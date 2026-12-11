@@ -18,4 +18,4 @@ Buka `index.html` di browser. Login tidak memerlukan kredensial; gunakan tombol 
 
 ## Publikasi
 
-Workflow GitHub Actions di `.github/workflows/pages.yml` menerbitkan isi repository ke GitHub Pages setiap ada push ke branch `main`.
+Aktifkan GitHub Pages satu kali melalui **Settings → Pages → Build and deployment → Source: GitHub Actions**, lalu jalankan workflow **Publish Pustaka Cilacap** dari tab Actions. Setelah aktif, workflow menerbitkan isi repository ke GitHub Pages setiap ada push ke branch `main`.
